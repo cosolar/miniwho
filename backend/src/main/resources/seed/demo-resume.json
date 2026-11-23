@@ -17,16 +17,16 @@
             "gender": "女",
             "showGender": true,
             "phone": "13800000000",
-            "email": "hao.jianli@example.com",
+            "email": "hao.jianli@minims.cn",
             "identity": "应届生",
             "city": "北京",
             "birthday": "2001-03",
-            "showAge": true,
+            "showAge": false,
             "nativePlace": "浙江杭州",
             "ethnicity": "汉族",
             "politics": "中共党员",
             "maritalStatus": "未婚",
-            "website": "https://example.com/haojianli"
+            "website": ""
           }
         }
       ]
@@ -37,12 +37,14 @@
       "title": "求职意向",
       "visible": true,
       "order": 1,
-      "meta": { "displayMode": "title_only" },
+      "meta": {
+        "displayMode": "title_only"
+      },
       "items": [
         {
           "id": "itm_intention",
           "fields": {
-            "jobTitle": "AI Agent Harness 研究员",
+            "jobTitle": "Agent 研发工程师",
             "city": "北京",
             "salaryMin": "30000",
             "salaryMax": "45000",
@@ -67,11 +69,20 @@
             "major": "软件工程（智能体方向）",
             "degree": "硕士",
             "schoolTag": "双一流",
-            "period": { "start": "2023-09", "end": "2026-06", "current": false },
+            "period": {
+              "start": "2023-09",
+              "end": "2026-06",
+              "current": false
+            },
             "gpa": "3.9 / 4.0",
             "rank": "前 5%",
-            "courses": ["大模型智能体", "强化学习", "自然语言处理", "软件工程"],
-            "note": "硕士课题：面向长程软件任务的 Agent Harness 评测与优化；一等学业奖学金（2024、2025）。"
+            "courses": [
+              "大模型智能体",
+              "强化学习",
+              "自然语言处理",
+              "软件工程"
+            ],
+            "note": "研究课题： 多智能体系统的工程化与评估；一等学业奖学金（2024、2025）。"
           }
         },
         {
@@ -81,11 +92,21 @@
             "major": "计算机科学与技术",
             "degree": "本科",
             "schoolTag": "双一流",
-            "period": { "start": "2019-09", "end": "2023-06", "current": false },
+            "period": {
+              "start": "2019-09",
+              "end": "2023-06",
+              "current": false
+            },
             "gpa": "3.8 / 4.0",
-            "rank": "前 10%",
-            "courses": ["数据结构", "操作系统", "数据库系统", "分布式系统", "机器学习"],
-            "note": "国家奖学金（2021）；CCPC 省级银奖；校级优秀毕业生。"
+            "rank": "前 5%",
+            "courses": [
+              "数据结构",
+              "操作系统",
+              "数据库系统",
+              "分布式系统",
+              "机器学习"
+            ],
+            "note": "国家奖学金（2021 年度）；CCPC 中国大学生程序设计竞赛省级金奖；蓝桥杯全国二等奖；中国软件杯全国三等奖；全国大学生计算机设计大赛国家级二等奖；校级优秀毕业生；专业排名前 5%，推免保送硕士研究生。"
           }
         }
       ]
@@ -104,10 +125,13 @@
             "company": "极简软件股份有限公司",
             "position": "AI Agent Harness 研究员",
             "workType": "全职",
-            "period": { "start": "2026-07", "end": "", "current": true },
+            "period": {
+              "start": "2026-07",
+              "current": true
+            },
             "city": "北京",
             "department": "AI 研发中心",
-            "content": "<ul><li>负责 Agent Harness 的评测与训练闭环，设计 6 类工具沙箱与 120+ 长程任务，单次全量回归从 3.5 小时压缩到 40 分钟。</li><li>搭建轨迹回放与失败归因流水线，定位上下文腐化、工具误用等高频问题，模型任务完成率从 54% 提升到 71%。</li><li>与训练团队共建 20 万条高质量轨迹，SFT 后单任务平均步数下降 28%，端到端推理成本下降 35%。</li><li>维护内部 Harness SDK 与接入文档，支持 5 个业务团队落地，Agent 功能灰度覆盖率达到 100%。</li></ul>"
+            "content": "<ul>\n <li>主导长程软件类 Agent 应用研发与迭代，基于隔离工具沙箱搭建 120 + 真实业务任务场景，设计任务调度与资源管控模块，将全量回归验证时长从 3.5h 压缩至 40min，支撑 Agent 版本快速灰度发布。</li>\n <li>开发 Agent 轨迹采集、回放与自动归因应用流水线，自动识别上下文腐化、工具误用、规划漂移等线上失效问题，持续迭代 Agent 策略，任务完成率由 54% 提升至 71%。</li>\n <li>参与 Agent 数据闭环建设，协同训练团队沉淀 20w 条真实交互轨迹，落地轨迹过滤、偏好采样逻辑，SFT 优化后的 Agent 应用单任务平均步数下降 28%，线上推理成本降低 35%。</li>\n <li>封装可复用 Agent 应用 SDK、标准化工具调用协议，配套开发接入文档与示例 Demo，降低业务接入成本，支撑 5 个业务团队快速定制开发专属 Agent 应用，实现能力灰度全覆盖。</li>\n <li>负责 Agent 应用的稳定性与风险管控，完善工具调用权限校验、输出结果校验模块，拦截幻觉、非法指令等风险输出，提升 Agent 在真实软件任务中的鲁棒性。</li>\n <li>参与 Agent 应用版本管理、A/B 测试平台搭建，设计对照实验方案，量化评估不同提示词、规划策略对线上 Agent 效果的影响，驱动产品化迭代。</li>\n</ul>"
           }
         },
         {
@@ -116,10 +140,14 @@
             "company": "极简软件股份有限公司",
             "position": "AI Agent 研究实习生",
             "workType": "实习",
-            "period": { "start": "2025-03", "end": "2026-05", "current": false },
+            "period": {
+              "start": "2025-03",
+              "end": "2026-05",
+              "current": false
+            },
             "city": "北京",
             "department": "AI 研发中心",
-            "content": "<ul><li>复现并改造 SWE-bench 风格评测流程，补齐容器化执行与补丁验证，评测结果可复现率从 82% 提升到 98%。</li><li>设计“规划-检索-编辑-验证”多智能体代码修复框架，在 300 道真实工单上解决率达到 61%，较单 Agent 基线高 14 个百分点。</li><li>完成 4 轮消融实验与 2 万字实验报告，沉淀为组内 Agent 评测规范，并被 2026 届校招评测沿用。</li></ul>"
+            "content": "<ul>\n <li>基于 SWE-bench 范式搭建代码修复 Agent 应用底座，开发容器化沙箱、补丁自动校验、环境复位模块，保证应用评测一致性，评测结果可复现率从 82% 提升至 98%。</li>\n <li>独立设计并实现「规划 - 检索 - 编辑 - 验证」多智能体代码修复应用框架，拆解多角色分工与交叉校验逻辑，缓解代码幻觉，在 300 条真实工单上达到 61% 解决率，较单 Agent 基线提升 14 个百分点。</li>\n <li>开发 Agent 工具调用、代码编辑、结果验证的可复用组件，抽象通用能力，为后续其他代码类 Agent 应用复用。</li>\n <li>完成多组消融对照实验，验证框架各模块收益，输出 2w 字实验分析报告，沉淀团队 Agent 应用开发、评测验收规范，该规范被沿用至 2026 届校招 Agent 应用验收。</li>\n <li>对接业务侧需求，参与代码修复 Agent 的试用反馈收集，根据用户反馈调整规划逻辑、提示词策略，优化 Agent 的输出格式与交付质量。</li>\n</ul>"
           }
         }
       ]
@@ -135,28 +163,40 @@
         {
           "id": "itm_proj_harness",
           "fields": {
-            "name": "Agent Harness 长程任务评测平台",
-            "role": "核心开发",
-            "period": { "start": "2025-09", "end": "2026-05", "current": false },
-            "content": "<ul><li>设计基于容器的任务运行时，统一 8 类工具接口与 3 种反馈信号，支持 200+ 任务并行回放。</li><li>建立 pass@1、执行步数、推理成本与故障恢复率四维指标，输出可视化对比报告，支撑 6 次模型版本决策。</li><li>引入断点续跑与轨迹压缩，单轮全量评测成本从 420 元降到 180 元，回归周期从 2 天缩短到 4 小时。</li></ul>"
+            "name": "研发效能代码 Agent",
+            "role": "项目负责人",
+            "period": {
+              "start": "2026-01",
+              "end": "2026-11",
+              "current": false
+            },
+            "content": "<ul>\n <li>仓库上下文方案由我主导 ：基于 Tree-sitter 做 AST 切片，结合调用图与向量检索做跨文件召回，解决「只看 diff 判断不了影响面」的问题；大仓库单次上下文从 120k 压到 18k，召回不降。</li>\n <li>三 Agent 协作由我设计 ：定位 Agent 找相关代码与历史 PR，修改 Agent 出补丁，验证 Agent 在 Docker 沙箱跑编译和单测；重试上限、失败回退策略由我定，无效补丁率下降 40%。</li>\n <li>误报抑制由我实现 ：规则过滤 + 二次评审模型双保险，有效问题命中率做到 71%，明显减少「说了等于没说」的噪声评论。</li>\n <li>CI 集成由我落地 ：设计增量扫描和分级评论（阻断 / 建议 / 提示）策略，只对改动影响面出结论，CI 平均耗时增加控制在 90 秒内。</li>\n <li>安全与权限由我负责 ：代码和密钥不出内网，工具调用按仓库粒度授权，所有产物留审计日志，满足安全团队上线要求。</li>\n <li>结果 ：CR 平均等待 6h → 40min，单测生成采纳率 48%，增量覆盖率 +12pt，年化节省约 1.8 万研发工时。</li>\n</ul>"
           }
         },
         {
           "id": "itm_proj_multiagent",
           "fields": {
-            "name": "多智能体代码修复系统",
-            "role": "核心开发",
-            "period": { "start": "2025-03", "end": "2025-09", "current": false },
-            "content": "<ul><li>构建规划、检索、编辑、验证四个协作角色，通过共享黑板传递上下文，累计修复真实工单 300+。</li><li>设计补丁级沙箱验证与失败回退策略，减少 70% 的无效提交，单工单平均耗时下降 36%。</li><li>在内部评测集上取得 61% 解决率，相关报告被采纳为 Agent 岗位校招评测基线。</li></ul>"
+            "name": "企业级 Agent 应用平台",
+            "role": "后端负责人",
+            "period": {
+              "start": "2025-03",
+              "end": "2026-02",
+              "current": false
+            },
+            "content": "<ul>\n <li>编排引擎由我主导，从 0 到 1 搭建 ：评估 LangChain / LangGraph / 自研三套方案后，我最终确定「DAG + ReAct 混合」方案——固定流程用 DAG 保证可控可审计，开放任务用 ReAct 保灵活；状态机、断点续跑、失败补偿都由我实现，长任务能从中间节点恢复。</li>\n <li>工具注册中心由我设计并实现 ：统一接入 OpenAPI / MCP / RPC 三类工具，自动生成参数 Schema，补齐入参校验、超时熔断、幂等键和租户级权限；我制定工具规范并推动业务方按模板接入，30+ 工具接入周期从 2 周降至 2 天。</li>\n <li>多租户与稳定性由我负责 ：实现租户隔离、调用配额和限流降级，模型侧做多供应商 fallback；高峰期限流触发后任务成功率仍保持 99% 以上。</li>\n <li>上下文与成本优化由我主导 ：分层上下文压缩（系统约束常驻 / 历史摘要 / 工具结果按需回填）+ Prompt 缓存 + 模型分级路由，单任务 Token 下降 42%，P95 延迟下降 38%。</li>\n <li>评测与 Trace 由我搭建 ：接入 OpenTelemetry 做全链路采集（Prompt / 工具调用 / 重试 / Token），沉淀 800+ 用例回归集；Agent 任务成功率从 78% 提升到 94%，线上 Badcase 下降 60%。</li>\n <li>业务落地由我推进 ：直接支撑 15 个业务 Agent 上线，我负责方案评审、性能压测和上线陪跑，把「每个业务自己接 LLM」变成「平台统一接」。</li>\n</ul>"
           }
         },
         {
           "id": "itm_proj_order",
           "fields": {
-            "name": "星图订单中台",
+            "name": "Multi-Agent 数据分析助手",
             "role": "后端开发实习生",
-            "period": { "start": "2022-03", "end": "2023-06", "current": false },
-            "content": "<ul><li>参与订单创建、拆单与履约模块，服务 6 条业务线，日处理订单 30 万单。</li><li>引入状态机与领域事件，跨团队联调周期从 3 周缩短到 5 天；建立灰度发布与回滚预案，上线 12 个版本未发生 P0 故障。</li></ul>"
+            "period": {
+              "start": "2025-03",
+              "end": "2025-12",
+              "current": false
+            },
+            "content": "<ul>\n <li>架构选型由我拍板 ：采用 Planner-Executor-Critic 三段式，最多 3 轮自修复；对比过单 Agent 直接生成 SQL，复杂问题准确率低 20pt，最终选了多 Agent 拆分。</li>\n <li>取数准确率由我提升 ：实现 Schema 检索 + 动态 few-shot 召回，复杂问题自动拆子查询；SQL 执行准确率做到 88%。</li>\n <li>口径治理由我推动 ：和数据分析师一起沉淀指标口径知识库并接入检索，重复口径争议下降 70%。</li>\n <li>SQL 安全由我负责 ：只读副本 + 执行沙箱 + 行数/耗时上限全部由我实现并接入，线上 0 次查库事故。</li>\n <li>成本与性能由我优化 ：小模型生成、大模型纠错的分级策略 + 查询结果缓存 + 租户限流，单次查询成本下降 55%，高峰可用性 99.9%。</li>\n <li>结果 ：取数需求自助率 70%，平均出数 3 天 → 10 分钟，数据团队重复需求下降 60%。</li>\n</ul>"
           }
         }
       ]
@@ -172,11 +212,15 @@
         {
           "id": "itm_campus_lab",
           "fields": {
-            "organization": "山河大学智能体实验室",
+            "organization": "山河大学人工智能创新技术研究院",
             "role": "研究助理",
             "subtype": "科研项目",
-            "period": { "start": "2024-03", "end": "2025-06", "current": false },
-            "content": "<p>参与国家自然科学基金面上项目“复杂任务下的大模型智能体规划”，负责评测框架与实验设计，产出 2 篇论文（1 篇 CCF-B 一作）。</p>"
+            "period": {
+              "start": "2023-10",
+              "end": "2025-10",
+              "current": false
+            },
+            "content": "<p>参与国家自然科学基金面上项目“复杂任务下的大模型智能体规划”，负责评测框架与实验设计，产出 4 篇论文（2 篇 CCF-A 一作）、专利1项。</p>"
           }
         },
         {
@@ -185,18 +229,12 @@
             "organization": "山河大学计算机学院学生会 · 技术部",
             "role": "部长",
             "subtype": "学生职务",
-            "period": { "start": "2020-09", "end": "2021-06", "current": false },
+            "period": {
+              "start": "2019-10",
+              "end": "2023-06",
+              "current": false
+            },
             "content": "<p>带领 12 人小组维护学院活动报名与签到系统，累计服务 5000+ 名学生；组织 6 场技术分享，覆盖 800+ 人次。</p>"
-          }
-        },
-        {
-          "id": "itm_campus_award",
-          "fields": {
-            "organization": "国家奖学金",
-            "role": "本科生",
-            "subtype": "奖学金",
-            "period": { "start": "2021-10", "end": "", "current": false },
-            "content": "<p>专业前 3%，连续两年获校级一等奖学金；获 CCPC 省级银奖。</p>"
           }
         }
       ]
@@ -212,7 +250,7 @@
         {
           "id": "itm_skills",
           "fields": {
-            "content": "<p>Python / Java / TypeScript；熟悉 LLM Agent、工具调用、上下文工程与多智能体协作；具备容器沙箱、轨迹回放、评测指标设计与大规模实验分析经验；熟悉 PyTorch、Transformers、LangGraph 与主流 Agent SDK。</p>"
+            "content": "<ul data-list=\"disc\">\n <li>编程语言：熟练 Python、Java、TypeScript，具备 Agent 应用后端与业务组件开发能力</li>\n <li>Agent 核心：精通 LLM Agent、工具调用、任务规划、记忆管理、多智能体协同开发</li>\n <li>框架生态：熟悉 LangGraph、Transformers、PyTorch 以及各类主流 Agent 开发 SDK</li>\n <li>评测基建：擅长 Benchmark 设计、轨迹回放、失败自动归因、大规模对照实验与指标量化</li>\n <li>沙箱环境：掌握 Docker 容器化、隔离执行沙箱搭建，保障 Agent 任务执行可复现、安全隔离</li>\n <li>数据闭环：能够设计、清洗、构建高质量 Agent 交互轨迹数据集，支撑 SFT 微调迭代</li>\n <li>业务落地：可独立封装 Agent SDK、标准化工具协议，支撑业务侧快速定制 Agent 应用</li>\n <li>研发流程：熟悉 A/B 测试、灰度上线、风险校验，具备从方案到交付的完整工程落地经验</li>\n</ul>"
           }
         }
       ]
@@ -223,14 +261,52 @@
       "title": "技能熟练度",
       "visible": true,
       "order": 7,
-      "meta": { "display": "progress" },
+      "meta": {
+        "display": "progress"
+      },
       "items": [
-        { "id": "itm_skill_python", "fields": { "name": "Python", "level": "精通" } },
-        { "id": "itm_skill_harness", "fields": { "name": "Agent Harness", "level": "精通" } },
-        { "id": "itm_skill_eval", "fields": { "name": "大模型评测", "level": "熟练" } },
-        { "id": "itm_skill_java", "fields": { "name": "Java", "level": "熟练" } },
-        { "id": "itm_skill_dist", "fields": { "name": "分布式系统", "level": "熟练" } },
-        { "id": "itm_skill_writing", "fields": { "name": "英文技术写作", "level": "熟练" } }
+        {
+          "id": "itm_skill_python",
+          "fields": {
+            "name": "Python",
+            "level": "精通"
+          }
+        },
+        {
+          "id": "itm_skill_harness",
+          "fields": {
+            "name": "Agent Harness",
+            "level": "精通"
+          }
+        },
+        {
+          "id": "itm_skill_eval",
+          "fields": {
+            "name": "大模型评测",
+            "level": "熟练"
+          }
+        },
+        {
+          "id": "itm_skill_java",
+          "fields": {
+            "name": "Java",
+            "level": "熟练"
+          }
+        },
+        {
+          "id": "itm_skill_dist",
+          "fields": {
+            "name": "分布式系统",
+            "level": "熟练"
+          }
+        },
+        {
+          "id": "itm_skill_writing",
+          "fields": {
+            "name": "英文技术写作",
+            "level": "熟练"
+          }
+        }
       ]
     },
     {
@@ -244,7 +320,7 @@
         {
           "id": "itm_paper",
           "fields": {
-            "content": "<ul><li>郝简历, 等. <strong>HarnessBench：面向长程软件任务的智能体执行框架评测</strong>. CCF-B 类会议, 2026.（第一作者）</li><li>郝简历, 等. <strong>多智能体代码修复中的验证反馈机制</strong>. CCF-C 类会议, 2025.（第二作者）</li></ul>"
+            "content": "<ul>\n <li>郝简历，等. HarnessBench：面向长程软件任务的智能体执行框架评测. <b>AAAI (CCF-A)</b>, 2026.（第一作者）</li>\n <li>郝简历，等. 面向长程工具 Agent 的自适应规划与记忆调度机制. <b>TPAMI (CCF-A 期刊)</b>, 2026.（第一作者）</li>\n <li>郝简历，等. DivideAgent：分层子智能体协同的长程任务规划方法. <b>IJCAI (CCF-A)</b>, 2025.（第二作者）</li>\n <li>郝简历，等. 大模型智能体幻觉风险的量化评估与约束方法.<b> TPAMI (CCF-A 期刊)</b>, 2025.（第二作者）</li>\n <li>郝简历，等. 一种面向智能体评测沙箱的容器化隔离调度方法，发明专利，2025.（第一发明人）</li>\n</ul>"
           }
         }
       ]
@@ -260,17 +336,17 @@
         {
           "id": "itm_portfolio_miniwho",
           "fields": {
-            "title": "MiniWho · 极简简历",
-            "link": "https://example.com/miniwho",
-            "content": "<p>开源 A4 简历工作台，负责 Vue 前端、Spring Boot 后端与多页 PDF 分页引擎，累计 1.2k Star。</p>"
+            "title": "极简简历 · MiniWho",
+            "link": "https://who.minims.cn",
+            "content": "<p>免费、开源、可自部署、Apache 2.0、前端 Vue 3 + Element Plus，后端 Java 17 + Spring Boot 3，接口和数据结构都写在文档里，方便二次开发。</p>"
           }
         },
         {
           "id": "itm_portfolio_bench",
           "fields": {
-            "title": "HarnessBench 评测集",
-            "link": "https://example.com/harnessbench",
-            "content": "<p>开源的 Agent 长程任务评测集，包含 200+ 任务、容器运行时与可视化对比报告。</p>"
+            "title": "极简智库 · MiniDocs",
+            "link": "https://docs.minims.cn",
+            "content": "<p>极简智库 MiniDocs 是一个可私有部署的 Markdown 知识库，Apache-2.0。多库管理、树形目录、Mermaid 与公式渲染；分享链接可加口令、设有效期、随时撤销，对方无需注册。单容器启动，SQLite 开箱即用。</p>"
           }
         }
       ]
@@ -286,7 +362,7 @@
         {
           "id": "itm_self",
           "fields": {
-            "content": "<p>2026 届硕士，研究方向为 AI Agent Harness 与长程任务评测。在极简软件完成从研究实习到全职的连续一年半实践，主导评测平台与多智能体代码修复系统，习惯用可复现的实验和数据驱动优化。工程基础扎实，能独立完成从问题定义、实验设计到工具落地的闭环。</p>"
+            "content": "<p>2026 届硕士，聚焦长程工具 Agent、代码智能体评测方向，有多篇 CCF A/B 类会议、期刊论文及发明专利产出。在极简软件完成一年半的 Agent 方向研究落地，主导 Agent Harness 评测训练闭环、多智能体代码修复框架研发；擅长构建隔离沙箱、自动化归因流水线与高质量轨迹数据集，以量化实验驱动模型迭代，具备独立开展研究、工程落地与成果沉淀的能力。</p>"
           }
         }
       ]
