@@ -49,7 +49,7 @@
 - [ ] `MINIWHO_MEDIA_SECRET` 固定下来并纳入备份：改了以后历史头像链接全部失效
 - [ ] 别在公网打开 Druid 监控页（`MINIWHO_DRUID_STAT=true`）
 - [ ] 小内存机器把 `MINIWHO_PDF_MAX_CONCURRENT` 降到 1，避免导出把服务打满
-- [ ] 定期备份数据库与 `uploads/`（见[部署指南 · 备份、恢复与升级](docs/部署指南.md)）
+- [ ] 定期备份数据库与 `uploads/`（见[部署指南 · 备份、恢复与升级](docs/使用指南/部署指南.md)）
 - [ ] 不需要注册就把注册开关留在关闭状态
 
 ## 处理流程

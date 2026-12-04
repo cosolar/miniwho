@@ -2,9 +2,10 @@
   <img src="docs/assets/logo-lockup.png" alt="极简简历 MiniWho · who.minims.cn" width="360" />
 </p>
 
-# 极简简历
+<h1 align="center">极简简历 MiniWho</h1>
+<p align="center">可自部署的开源在线简历工作台 · 60 套 A4 模板 · 服务端 PDF 导出</p>
 
-<p>
+<p align="center">
   <a href="https://github.com/cosolar/miniwho/actions/workflows/ci.yml"><img src="https://github.com/cosolar/miniwho/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License"></a>
   <a href="https://hub.docker.com/r/minimscn/miniwho/tags"><img src="https://img.shields.io/docker/v/minimscn/miniwho?label=docker&color=0a7d76" alt="Docker image"></a>
@@ -17,12 +18,14 @@
 
 前端 Vue 3 + Element Plus，后端 Java 17 + Spring Boot 3 + Sa-Token + MyBatis-Plus，默认 SQLite、可选 MySQL 8。**全部功能免费，无会员、无付费模板、无广告与第三方统计。**
 
-简历制作：**[who.minims.cn](https://who.minims.cn)**（官方站点）
+📝 简历制作：**[who.minims.cn](https://who.minims.cn)**（官方站点）
 
-![logo-cover.png](docs/assets/logo-cover.png)
+📖 使用指南：**[https://docs.minims.cn/share/miniwho](https://docs.minims.cn/share/miniwho)**
+
+![logo-cover.png](docs/assets/logo-cover.webp)
 ---
 
-## 名字的含义
+## 💡 名字的含义
 
 **Mini** 是最小可用的意思：一个单页、可自部署、没有会员体系的小工具，只保留「把履历说清楚」真正必需的部分。
 
@@ -32,21 +35,21 @@
 
 ---
 
-## 界面预览
+## 🖼️ 界面预览
 
-官方网站首页，右侧是真实渲染的 A4 简历（不是示意图）：
+**首页 · 所见即所得** — 左侧是产品主张，右侧直接渲染一份真实 A4 简历；首页示例与工作台共用同一套渲染，不是示意图。
 
 ![首页](docs/assets/shots/home.png)
 
-模板中心：60 套官方版式随镜像发版，社区分享的版式另计，预览全部来自真实结构化内容：
+**模板中心 · 60 套官方版式** — 随镜像发版，社区版式另计；缩略图全部来自真实结构化内容，切换版式不动简历内容。
 
 ![模板中心](docs/assets/shots/templates.png)
 
 ---
 
-## 功能
+## ✨ 功能
 
-### 简历编辑
+### ✏️ 简历编辑
 
 - 18 种结构化模块：基本信息、求职意向、教育背景、工作经历、项目经历、在校经历、个人技能、技能熟练度、论文发表、作品集、自我评价、考研信息、竞赛经历、获奖情况、资格证书、论文期刊、兴趣爱好、自定义模块。
 - 模块可排序、显示 / 隐藏、重命名；基本信息与教育背景不可隐藏。
@@ -60,7 +63,7 @@
 - 首页与模板中心展示的示例简历全站共用一份，由管理员把工作台上任意一份简历标为「首页示例」，不登录时回落到随代码打包的出厂示例。
 - 预览里的证件照按示例简历的「性别」挑随代码打包的静态照片（男 / 女各一张，性别留空或「不公开」时回落首字徽标），不走真实头像通道，所以十几张缩略图不会出现签名链接过期的情况。
 
-### 模板与导出
+### 🎨 模板与导出
 
 - 60 套原创 A4 模板：初版 12 套版式（青禾、墨线、侧影、城市、简雅、秋叶、技术、学术、晨星、启航、青瓦、金石）+ 19 套随 jar 内置的设计版式（青领、素笺、紫锋、流彩、简牍、青岚、紫藤、蓝舟、苍岩、墨川、碧笺、松石、紫棠、青瓷、朱砂、竹隐、蓝屿、海川、云笺）+ 23 套按行业补充的版式（青霭、蓝辙、素白、研路、简青、雅黛、素钉、双影、旗墨、紫垣、朱绫、汐岸，以及碧波、橙意、天青、墨白、鎏金、素栏、青函、灰阶、绯樱、玄墨、夜航）+ 6 套带新骨架的版式（切影、表册、卡片、杂志、蓝图、折页）。
 - 单栏、双栏、色带、居中、时间轴、头像单栏、经典、通栏照片侧栏、页眉证件照、标签式页眉、斜切色带旗标等不同版式，均有独立排版逻辑。
@@ -75,9 +78,9 @@
 - 导入校验一次返回全部不合规原因；同命名空间重复导入即升级该模板，正在使用的简历跟着换新版式，PDF 缓存自动失效。
 - **「我的模板」页是模板包的唯一操作区**（`/my-templates`）：导入、导出、删除，以及两个开关——分享到模板中心、允许他人导出模板包。模板中心与预览页都不提供导入入口。
 - **站内分享**：分享到模板中心后，本站所有用户（含访客）都能在「社区模板」组里选用；导出权限关掉时别人只能选用、不能下载包，服务端对非作者返回 403，前端只把按钮换成「仅可使用」。取消分享不会破坏别人已经在用的简历。
-- 自己写模板包请看 [模板包格式](docs/模板包格式.md)。
+- 自己写模板包请看 [模板包格式](docs/开发指南/模板包格式.md)。
 
-### 分享
+### 🔗 分享
 
 - 生成高熵随机分享链接，可设置 4–20 位访问密码。
 - 可选有效期（1–365 天或永久）、是否允许打印 / 下载。
@@ -86,14 +89,14 @@
 - 分享页同样渲染简历照片，照片链接是带 HMAC 签名的短时效地址，无法被猜测或长期转发。
 - 分享页提供独立品牌页头、有效期提示与隐私说明。
 
-### 简历诊断
+### 🩺 简历诊断
 
 - 五维规则评分：完整度 25 分、岗位匹配 25 分、表达质量 20 分、成果量化 15 分、格式规范 15 分。
 - 输出总分、等级（优秀 / 良好 / 待提升 / 需打磨）、维度明细与最多 12 条可执行建议。
 - 建议按优先级排序，可直接跳转到对应模块修改。
 - 内容更新后提示报告已过期，支持一键重新诊断；结果可复现，不依赖外部 AI。
 
-### 账号与管理
+### 👤 账号与管理
 
 - 用户名 / 密码注册登录，BCrypt 密码哈希，Sa-Token 会话令牌。
 - 邮箱注册：6 位验证码走标准 SMTP 发送，验证码 bcrypt 存储、10 分钟有效、一次即废；同一邮箱 60 秒内不能重发、每小时最多 5 封，连错 5 次直接作废。
@@ -108,7 +111,7 @@
 - 管理后台：运营概览（含上传占用与「运行环境」健康卡片）、用户列表与冻结 / 恢复（含邮箱验证状态）与重置密码（随机密码邮件发送）、站点设置（内容宽度 + 注册方式与通道配置）、模板启停、一键导出全部官方模板包（部署迁移备份）、首页示例简历设置、意见反馈回复。
 - 用户反馈入口：登录后可在个人中心提交反馈，管理员在后台查看与处理。
 
-### 工程与安全
+### 🛡️ 工程与安全
 
 - 默认 SQLite 零配置启动，一条 `SPRING_PROFILES_ACTIVE=mysql` 切换 MySQL 8。
 - 后端统一响应信封、参数校验、全局异常处理。
@@ -131,7 +134,7 @@
 
 ---
 
-## 技术栈
+## 🧱 技术栈
 
 | 层 | 技术 |
 | --- | --- |
@@ -140,27 +143,25 @@
 | 数据库 | SQLite（默认）/ MySQL 8 |
 | 部署 | Docker 镜像（`minimscn/miniwho`）/ Docker Compose、Nginx、Maven、npm |
 
-- [使用教程](docs/使用教程.md)
-- [部署指南](docs/部署指南.md)
-- [新手应用镜像快速部署教程](docs/新手应用镜像快速部署教程.md)
-- [API 文档](docs/API.md)
-- [模板包格式](docs/模板包格式.md)
-- [模板主题开发指南](docs/模板主题开发指南.md)
+文档入口：[docs/README.md](docs/README.md)
+
+- **使用指南**：[快速开始](docs/使用指南/快速开始.md) · [使用教程](docs/使用指南/使用教程.md) · [新手应用镜像快速部署教程](docs/使用指南/新手应用镜像快速部署教程.md) · [部署指南](docs/使用指南/部署指南.md)
+- **开发指南**：[API 文档](docs/开发指南/API.md) · [模板包格式](docs/开发指南/模板包格式.md) · [模板主题开发指南](docs/开发指南/模板主题开发指南.md)
 - [自定义模板资源](docs/template/模版资源.md)：作者仍在维护的 6 套社区模板包存档（更早 18 套已随发版升级为官方模板）
 - [更新日志](CHANGELOG.md) · [贡献指南](CONTRIBUTING.md) · [安全策略](SECURITY.md)
 - [Apache License 2.0](LICENSE)
 ---
 
-## 快速开始
+## 🚀 快速开始
 
-### 环境要求
+### 🧰 环境要求
 
 - JDK 17+
 - Maven 3.8+
 - Node.js 18+（推荐 20 / 22）
 - 可选：Docker 24+ 与 Docker Compose v2
 
-### 1. 启动后端（SQLite 零配置）
+### 1. ⚙️ 启动后端（SQLite 零配置）
 
 ```bash
 cd backend
@@ -176,9 +177,9 @@ MINIWHO_ADMIN_PASSWORD='换成你自己的强密码' mvn spring-boot:run
 
 后端地址：`http://localhost:8080`，健康检查：`GET /api/health`。
 
-> 服务端 PDF 导出需要本机存在 Chrome / Edge / Chromium 可执行文件。桌面环境一般已具备；容器或无桌面的服务器请按[部署指南](docs/部署指南.md)安装 chromium，否则导出接口返回 `PDF_ENGINE_UNAVAILABLE`，前端会自动回落到浏览器打印（页面进预览时先查 `GET /api/pdf/status`，探测到引擎不可用就直接走打印面板）。这一项缺失只让健康检查变成 `DEGRADED`，不影响登录与编辑。
+> 服务端 PDF 导出需要本机存在 Chrome / Edge / Chromium 可执行文件。桌面环境一般已具备；容器或无桌面的服务器请按[部署指南](docs/使用指南/部署指南.md)安装 chromium，否则导出接口返回 `PDF_ENGINE_UNAVAILABLE`，前端会自动回落到浏览器打印（页面进预览时先查 `GET /api/pdf/status`，探测到引擎不可用就直接走打印面板）。这一项缺失只让健康检查变成 `DEGRADED`，不影响登录与编辑。
 
-### 2. 启动前端
+### 2. 💻 启动前端
 
 ```bash
 cd frontend
@@ -188,7 +189,7 @@ npm run dev
 
 打开 `http://localhost:5173`。开发模式下 Vite 会将 `/api` 代理到 `http://localhost:8080`。
 
-### 3. 登录体验
+### 3. 🔐 登录体验
 
 | 账号 | 密码 | 说明 |
 | --- | --- | --- |
@@ -198,9 +199,9 @@ npm run dev
 > 以上账号仅用于本地演示。公开部署前请修改密码；正式部署应设置 `MINIWHO_ADMIN_PASSWORD`（管理员始终会创建）。Compose 与 `.env.example` 的 `MINIWHO_SEED_DEMO` 默认就是 `false`，直接 `java -jar` 部署时请同样显式设为 `false`，跳过 demo 与示例数据。
 
 > 本地开发默认不开邮箱注册和 GitHub 登录（SMTP 与 OAuth 凭据都是空的），注册入口也默认关闭。
-> 想试这两种方式，见 [部署指南 · 注册方式与邮件](docs/部署指南.md)。
+> 想试这两种方式，见 [部署指南 · 注册方式与邮件](docs/使用指南/部署指南.md)。
 
-### Docker 一键启动
+### 🐳 Docker 一键启动
 
 **方式 A：直接用已发布镜像（不用装 JDK / Maven / Node）**
 
@@ -228,11 +229,11 @@ docker compose up -d --build
 
 访问 `http://localhost:8088`。前端页面与 API 打在**同一个镜像**里（前端产物随 jar 发布），对外只暴露一个端口；MySQL 仍是独立服务。
 
-只想用 MySQL、又不想本地构建时，把 compose 里的 `app` 改成 `image: minimscn/miniwho:latest` 即可，现成文件与全部参数见 [部署指南](docs/部署指南.md)。
+只想用 MySQL、又不想本地构建时，把 compose 里的 `app` 改成 `image: minimscn/miniwho:latest` 即可，现成文件与全部参数见 [部署指南](docs/使用指南/部署指南.md)。
 
 ---
 
-## 项目结构
+## 📁 项目结构
 
 ```text
 miniwho/
@@ -268,12 +269,19 @@ miniwho/
 │   │   └── main.js
 │   └── package.json
 ├── docs/
+│   ├── README.md                   # 文档导航
 │   ├── assets/                     # LOGO 原图与横版导出
-│   ├── 使用教程.md
-│   ├── 部署指南.md
-│   ├── API.md
-│   ├── 模板包格式.md               # 作者指南：字段、能力白名单、CSS 规则
-│   ├── 模板主题开发指南.md          # 从零做一套主题：配方库、分页铁律、验收清单
+│   ├── 使用指南/
+│   │   ├── README.md
+│   │   ├── 快速开始.md
+│   │   ├── 使用教程.md
+│   │   ├── 部署指南.md
+│   │   └── 新手应用镜像快速部署教程.md
+│   ├── 开发指南/
+│   │   ├── README.md
+│   │   ├── API.md
+│   │   ├── 模板包格式.md           # 字段、能力白名单、CSS 规则
+│   │   └── 模板主题开发指南.md      # 配方库、分页铁律、验收清单
 │   └── template/                   # 自定义模板包存档（6 套社区模板的 JSON 原件）
 ├── Dockerfile                      # 单镜像：前端产物 + Spring Boot
 ├── docker-compose.yml
@@ -284,9 +292,9 @@ miniwho/
 
 ---
 
-## 配置项
+## 🔧 配置项
 
-### 通用 / SQLite
+### 🗃️ 通用 / SQLite
 
 | 环境变量 | 默认值 | 说明 |
 | --- | --- | --- |
@@ -309,7 +317,7 @@ miniwho/
 | `MINIWHO_DELETION_PURGE_DELAY` | `21600000` | 到期注销账号的清库扫描间隔（毫秒），默认 6 小时；7 天宽限期本身固定在代码里，这里只调扫描频率 |
 | `MINIWHO_DELETION_PURGE_INITIAL_DELAY` | `90000` | 进程启动后首扫的延迟，用来接住重启窗口里到期的账号 |
 
-### 注册方式 / 邮件 / GitHub 登录
+### 🔑 注册方式 / 邮件 / GitHub 登录
 
 这些凭据既可以走环境变量，也可以登录后门 `/admin` → 站点设置 → 通道配置在线填，**保存即生效、不用重启也不用重拉容器**：取值按项判定，后台填过的用后台的，没填的才回落到下面的环境变量；某一项在后台清空后重新回落到环境变量。授权码与 Client secret 只写不读，但会和开关一起明文存进 `site_settings` 表——别让数据库暴露到公网。
 
@@ -331,7 +339,7 @@ miniwho/
 
 GitHub OAuth App 的回调地址填 `https://<你的域名>/api/auth/oauth/github/callback`，与后台「站点设置」页面显示的那一条完全一致，直接复制即可。
 
-### MySQL profile
+### 🐬 MySQL profile
 
 | 环境变量 | 默认值 |
 | --- | --- |
@@ -344,7 +352,7 @@ GitHub OAuth App 的回调地址填 `https://<你的域名>/api/auth/oauth/githu
 
 ---
 
-## 数据与隐私
+## 🔒 数据与隐私
 
 - 简历正文以 JSON 存储在 `resumes.content`，模块偏好与样式分别存储。
 - 简历照片独立存储于 `uploads/avatars/{简历 ID}/`，只保留服务端重编码后的版本；更换形状不会重新上传图片，删除头像或删除简历会一并清理磁盘文件。
@@ -358,7 +366,7 @@ GitHub OAuth App 的回调地址填 `https://<你的域名>/api/auth/oauth/githu
 
 ---
 
-## 已知边界与路线图
+## 🗺️ 已知边界与路线图
 
 当前版本聚焦「可运行、可自部署、可验证」的完整 MVP，以下能力暂未实现：
 
@@ -375,7 +383,7 @@ GitHub OAuth App 的回调地址填 `https://<你的域名>/api/auth/oauth/githu
 ---
 
 
-## 贡献
+## 🤝 贡献
 
 欢迎 issue、PR 和模板投稿，也欢迎直接 Fork 改造成团队内部工具。
 
@@ -386,7 +394,7 @@ GitHub OAuth App 的回调地址填 `https://<你的域名>/api/auth/oauth/githu
 
 提交前请确认：后端 `mvn -B test --file backend/pom.xml` 通过，前端 `npm test` 与 `npm run build` 通过，并且没有带上 `.env`、数据库文件、上传附件或任何真实个人信息。
 
-## License
+## 📜 License
 
 [Apache License 2.0](LICENSE) © 2026 MiniWho contributors
 

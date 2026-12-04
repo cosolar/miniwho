@@ -834,7 +834,7 @@ GET /api/templates/mine
 POST /api/templates/import
 Content-Type: application/json
 
-{ "api": 1, "id": { "namespace": "lin", "code": "mudan", "version": "1.0.0" }, "...": "见 docs/模板包格式.md" }
+{ "api": 1, "id": { "namespace": "lin", "code": "mudan", "version": "1.0.0" }, "...": "见 docs/开发指南/模板包格式.md" }
 ```
 
 请求体就是模板包本身，不需要再套一层信封。校验分两关：字段与渲染器能力（`TemplatePackageCodec`）、CSS 净化（`TemplateCssSanitizer`），**所有问题一次返回**。第一关按白名单收口，只接受 `api` / `id` / `meta` / `theme` / `capability` / `sortWeight` / `style` / `sample` 这些顶层字段；请求体里出现 `basics`、`education`、`sectionTitles` 等简历字段时会直接返回「这是一份简历数据，不是模板包」，而不是把简历内容当成模板落库。校验失败时的响应：
@@ -2334,8 +2334,8 @@ curl -s -X POST "$BASE/resumes/1/shares" \
 
 ## 13. 相关文档
 
-- [项目说明](../README.md)
-- [使用教程](使用教程.md)
-- [部署指南](部署指南.md)
-- 前端接口封装：[`frontend/src/api/index.js`](../frontend/src/api/index.js)
-- 模块字段定义：[`frontend/src/data/sectionCatalog.js`](../frontend/src/data/sectionCatalog.js)
+- [项目说明](../../README.md)
+- [使用教程](../使用指南/使用教程.md)
+- [部署指南](../使用指南/部署指南.md)
+- 前端接口封装：[`frontend/src/api/index.js`](../../frontend/src/api/index.js)
+- 模块字段定义：[`frontend/src/data/sectionCatalog.js`](../../frontend/src/data/sectionCatalog.js)

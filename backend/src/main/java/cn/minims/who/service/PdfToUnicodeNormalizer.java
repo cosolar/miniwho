@@ -35,7 +35,7 @@ import java.util.regex.Pattern;
  * <p>这里只改 CMap 里的目标码点，内容流与字体一个字节都不动，所以版面与字形和改写前完全一致。
  * 兜不住的那些部首（U+2E80–U+2EFF 在 Unicode 里没有兼容分解）走
  * {@code RADICAL_TO_IDEOGRAPH} 表，表里的对应关系取自镜像实际安装的 NotoSansCJKsc，
- * 生成方式见 {@code docs/部署指南.md} 的字体说明。用微软雅黑、SimSun 这类
+ * 生成方式见 {@code docs/使用指南/部署指南.md} 的字体说明。用微软雅黑、SimSun 这类
  * 「部首与汉字不共字形」的字体渲染时本来就查不到部首码点，这个方法原样返回。
  */
 @Component

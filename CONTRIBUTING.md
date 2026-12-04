@@ -41,7 +41,7 @@ npm run dev
 
 打开 `http://localhost:5173`，Vite 会把 `/api` 代理到 `http://localhost:8080`（改端口用 `VITE_PROXY_TARGET`）。
 
-想验证单镜像或 MySQL 形态，直接照[新手应用镜像快速部署教程](docs/新手应用镜像快速部署教程.md)与[部署指南](docs/部署指南.md)走。
+想验证单镜像或 MySQL 形态，直接照[新手应用镜像快速部署教程](docs/使用指南/新手应用镜像快速部署教程.md)与[部署指南](docs/使用指南/部署指南.md)走。
 
 ## 测试
 
@@ -73,7 +73,7 @@ npm test
 - **权限**：管理员接口标 `@RequireAdmin`；普通资源的归属校验放在 service，越权一律按「不存在」返回 404。
 - **异常**：业务失败抛 `BizException`（`badRequest` / `notFound` / `conflict` …），由 `GlobalExceptionHandler` 统一映射，不要在 controller 里手写响应。
 - **表结构变更**：往 `db/schema-*.sql` 加列的同时，在 `SchemaMigrator` 里写幂等的 `ALTER TABLE ADD COLUMN`，保证存量库能升级；需要数据回填的迁移要能在启动时安全重跑。
-- **模板相关**：模板包改动必须同步 `template-packages/` 下的 JSON 与迁移逻辑，且不能破坏包 CSS 依赖的 DOM 结构（见[模板主题开发指南](docs/模板主题开发指南.md)）。
+- **模板相关**：模板包改动必须同步 `template-packages/` 下的 JSON 与迁移逻辑，且不能破坏包 CSS 依赖的 DOM 结构（见[模板主题开发指南](docs/开发指南/模板主题开发指南.md)）。
 - **不要顺手重构无关文件**：一个提交只解决一件事，格式化全文件会让 review 淹没真正的改动。
 
 ## 前端代码约定
@@ -87,7 +87,7 @@ npm test
 
 模板是一份 JSON（`theme` + 配置 + 可选的 `style`），服务端会做 schema 校验和 CSS 净化。投稿前请先：
 
-1. 读[模板包格式](docs/模板包格式.md)与[模板主题开发指南](docs/模板主题开发指南.md)；
+1. 读[模板包格式](docs/开发指南/模板包格式.md)与[模板主题开发指南](docs/开发指南/模板主题开发指南.md)；
 2. 走「我的模板 → 导入」自测一遍，确认能导入、能渲染、能导出 PDF、能正确分页；
 3. 在 issue 里描述适用人群与设计思路，附一份示例数据下的截图和模板包文件。
 
@@ -99,16 +99,17 @@ npm test
 
 | 改动 | 同步位置 |
 | --- | --- |
-| 接口路径、参数、错误码 | `docs/API.md` |
-| 环境变量、端口、部署步骤 | `docs/部署指南.md`、`.env.example`、`docker-compose.yml` |
-| 版本号 | `backend/pom.xml`、`frontend/package.json`、`docs/API.md` 的版本行（文档里的镜像统一写 `latest`，不写具体版本） |
-| 用户可见的行为变化 | `docs/使用教程.md` |
+| 接口路径、参数、错误码 | `docs/开发指南/API.md` |
+| 环境变量、端口、部署步骤 | `docs/使用指南/部署指南.md`、`.env.example`、`docker-compose.yml` |
+| 版本号 | `backend/pom.xml`、`frontend/package.json`、`docs/开发指南/API.md` 的版本行（文档里的镜像统一写 `latest`，不写具体版本） |
+| 用户可见的行为变化 | `docs/使用指南/使用教程.md` |
+| 新增或移动文档页面 | `docs/README.md` 与所属目录的 `README.md` 目录页，并检查全仓库旧链接 |
 
 ## 发版清单
 
 按顺序走，别跳步——先打 tag 再补版本号，构建出来的镜像会带着旧版本号，只能删远端 tag 重发一次。
 
-1. **改版本号**，四处必须一致：`backend/pom.xml`、`frontend/package.json`、`frontend/package-lock.json`（根节点与 `packages.""` 两处）、`docs/API.md` 顶部的「后端版本」行；
+1. **改版本号**，四处必须一致：`backend/pom.xml`、`frontend/package.json`、`frontend/package-lock.json`（根节点与 `packages.""` 两处）、`docs/开发指南/API.md` 顶部的「后端版本」行；
 2. **写 `CHANGELOG.md`**：新版本置顶，只写用户可见的变化，内部重构不写；改动涉及表结构或存量数据的单独标注；
 3. **跑测试**：`mvn -B test --file backend/pom.xml`，以及 `frontend` 下的 `npm test` 与 `npm run build`；
 4. **提交并推送**：`chore: bump version to x.y.z`；
