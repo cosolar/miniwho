@@ -2,7 +2,7 @@
   <img src="docs/assets/logo-lockup.png" alt="极简简历 MiniWho · who.minims.cn" width="360" />
 </p>
 
-<h1 align="center">极简简历 MiniWho</h1>
+<h1 align="center">极简简历 · MiniWho</h1>
 <p align="center">可自部署的开源在线简历工作台 · 60 套 A4 模板 · 服务端 PDF 导出</p>
 
 <p align="center">
@@ -11,6 +11,8 @@
   <a href="https://hub.docker.com/r/minimscn/miniwho/tags"><img src="https://img.shields.io/docker/v/minimscn/miniwho?label=docker&color=0a7d76" alt="Docker image"></a>
   <a href="https://who.minims.cn"><img src="https://img.shields.io/badge/demo-who.minims.cn-0a7d76.svg" alt="Demo"></a>
 </p>
+
+![logo-cover.png](docs/assets/logo-cover.webp)
 
 **把履历写清楚，让机会看见你。**
 
@@ -22,7 +24,6 @@
 
 📖 使用指南：**[https://docs.minims.cn/share/miniwho](https://docs.minims.cn/share/miniwho)**
 
-![logo-cover.png](docs/assets/logo-cover.webp)
 ---
 
 ## 💡 名字的含义
